@@ -26,11 +26,16 @@ const groups = [
       "edi bot, kwento mo 'yan",
       "amoy basang aso tong kumag na 'to",
       "puta, baho mo, layo ka nga"
+      "lahka bot ako ha",
+      "teka bot ako bili lang ako ng pake",
+      "bot ako ha la pake owner sayo",
+      "tadyakan ng kapwa bot ko lola mo",
+      
     ]
   },
   {
     name: "trash-talk",
-    triggers: ["weak", "laro", "tanginamo", "lala", "patawa", "gago", "bobo", "tanga", "hahahaa", "pake ko", "sino yan"],
+    triggers: ["weak", "laro", "tanginamo", "lala", "patawa", "gago", "bobo", "tanga", "hahahaa", "pake ko", "sino yan", "lamya"],
     replies: [
  "bugok galit ka na ba jan",
  "bugok lsm ka pa jan",
@@ -73,12 +78,24 @@ const groups = [
  " bugok sige aningin mo po utak mo kung meron ka non",
  "bugok nakakasabay ka pa po ba samen?",
  "bugok hindi po ba parang lugi ka ako may utak ikaw wala?",
- "bugok pag inofferan ka po ng utak tatanggapin mo ba?",     
+ "bugok pag inofferan ka po ng utak tatanggapin mo ba?",  
+ "bugok nasubukan mo na bang tumahimik?",
+ "bugok may sumungalngal na ba sa bibig mo?",
+ "bugok kung bibigyan ako ng chance sapakin ulo mo itatake ko po",
+ "bugok kung tadyakan kita okay lang po ba sayo?",
+ "bugok gusto mo po ba sumubok ng 50 inch ko?",
+ "bugok baka willing ka mag try ng arabic dih ko?",
+ "bugok sana mag-patadyak ka na po saken:)",
+ "bugok bakit parang ikaw lang po may pake sa pinagsasabi mo?",
+ "bugok pero legit po ba na hybrid kang aso?",
+ "bugok naniniwala po ako sa kasabihang tanga ka",
+ "bugok di ka po ba napapagod sa katarantaduhan mo?",
+ "bugok baka pagod na po daliri mo kaka-type jan, sa oten ko nalang po ikaw", 
     ]
   },
   {
-    name: "jaiden",
-    triggers: [],
+    name: "koda",
+    triggers: ["aso"],
     replies: [
       "si badap na naman",
       "al-bai-no",
@@ -94,7 +111,7 @@ const groups = [
       "turo mo sino nag tanong",
       "bilang ka muna",
       "moka ka libro",
-      "moka ma fan",
+      "moka ka fan",
       "moka ka mama mo",
       "moka ka lapis",
       "moka ka tiles",
@@ -112,6 +129,12 @@ const groups = [
       "wag ka mapagod pls huh",
       "tabaan mo lang huh",
       "takot ako sa moka mo mokabayawak",
+      "bat may amoy lupa, ah ikaw yon",
+      "mata mo banlag",
+      "mata mo baleleng",
+      "mokaka oslo",
+      "mokaka janitorfish",
+      "mokaka libagen",
     ]
   }
 ];
