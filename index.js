@@ -36,7 +36,7 @@ const { createNicknameLockGuard } = require("./nickname-lock-guard");
 const { createReactionAudience, validateReactionTarget } = require("./reaction-audience");
 const { executeMassSetNickname } = require("./mass-setnn");
 const licenseGuard = createLicenseGuard();
-const raidMode = createRaidMode({ getApi: () => messengerApi, namespace: "test-bot" });
+const raidMode = createRaidMode({ getApi: () => messengerApi, namespace: "kodabot" });
 const eclipseControlsStore = createEclipseControlsStore({ namespace: "test-bot" });
 const countdownEngine = createCountdownEngine({ store: eclipseControlsStore, getApi: () => messengerApi });
 const groupTitleGuard = createGroupTitleGuard({ store: eclipseControlsStore, getApi: () => messengerApi });
