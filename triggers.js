@@ -25,8 +25,7 @@ const groups = [
       "wala akong pake sa sinasabi mo e, pano yan?",
       "edi bot, kwento mo 'yan",
       "amoy basang aso tong kumag na 'to",
-      "puta, baho mo, layo ka nga"
-      "lahka bot ako ha",
+      "puta, baho mo, layo ka nga",
       "teka bot ako bili lang ako ng pake",
       "bot ako ha la pake owner sayo",
       "tadyakan ng kapwa bot ko lola mo",
