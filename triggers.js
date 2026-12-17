@@ -30,7 +30,7 @@ const groups = [
       "bot ako ha la pake owner sayo",
       "tadyakan ng kapwa bot ko lola mo",
       "wag ka pasibak sa bot ko hoy"
-      "bot nang bot, may naniniwala ba sayo?",
+      "bot nang bot may naniniwala ba sayo",
       "bot eno, tanga",
       "bot nang bot, siraulong nilalang",
       "amoy kulob ka pa, nagmamarunong ka na",
