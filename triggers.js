@@ -30,7 +30,18 @@ const groups = [
       "bot ako ha la pake owner sayo",
       "tadyakan ng kapwa bot ko lola mo",
       "wag ka pasibak sa bot ko hoy"
-      
+      "bot nang bot, may naniniwala ba sayo?",
+      "bot eno, tanga",
+      "bot nang bot, siraulong nilalang",
+      "amoy kulob ka pa, nagmamarunong ka na",
+      "isa pang bot, tadyakan ko lolo mo",
+      "teka bot ako, hanap lang ako ng kausap na may utak",
+      "bot ako pero mas may silbi pa ko sayo tanginaka",
+      "mama mo bot tanga",
+      "kung bot ako sopaen mo nga to",
+      "wag ka maaning dyan tanga",
+      "ako yung bot na sosopaen mo ngayon",
+      "sino muna may pake",
     ]
   },
   {
@@ -96,7 +107,7 @@ const groups = [
  "dawg basahen ko ba yan",
  "dawg pansinin ko ba yan",
  "dawg di ko mabasa", 
- "dawg sino muna nag tanong?
+ "dawg sino muna nag tanong?",
     ]
   },
   {
