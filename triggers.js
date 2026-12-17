@@ -162,7 +162,7 @@ const groups = [
       "moka ka tuko",
       "moka ka tambucho",
       "moka ka kaldero",
-      "moka ka balut
+      "moka ka balut",
       "moka ka fishball",
       "moka ka lizard",
       "moka ka paa",
