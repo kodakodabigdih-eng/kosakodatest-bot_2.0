@@ -6,7 +6,7 @@ const { rememberBanatReply, pickBanatReply } = require("./banat-memory");
 const groups = [
   {
     name: "bot",
-    triggers: ["bot", "robot", "ai"],
+    triggers: ["bot", "robot", "ai",],
     replies: [
       "ikaw bot",
       "mama mo bot",
