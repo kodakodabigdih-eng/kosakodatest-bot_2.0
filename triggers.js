@@ -121,6 +121,18 @@ const groups = [
  "lods meet my dog 🫵🏻",
  "lods wala ka nga chance saken",
  "lods anlala mo jan",
+ "lods sinabi ko bang lumamya ka jan",
+ "kulata nga lang abot mo saken kulet",
+ "lods testing nga natin kung matigas yang olo mo kotongan ko",
+ "lods na try mo na ma uppercut sa muka?",
+ "lods naghahanap ako ng bubugbugin e, ikaw nalang pwede ba?",
+ "lods kung tutuusin pag nakita ko muka mo duduraan kita e",
+ "lods sana hindi ka panget sa personal",
+ "lods talagang isasabuhay mo pagiging obese?",
+ "lods wag mo sanayin sarili mo maging mataba, bigat niyan",
+ "lods di kita hahayaan mag dabog jan, magccrash tong gc", 
+ "parang tao rin talaga to eno",
+ "lods parang totoong robot ka talaga jan",
     ]
   },
   {
